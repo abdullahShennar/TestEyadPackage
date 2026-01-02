@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApplication2", "WebApplication2\WebApplication2.csproj", "{D2AB3420-3A70-490D-81F0-8E538A757B67}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Eyad", "Eyad\Eyad.csproj", "{7EB795CB-EBBE-4DB8-A0B2-7CE0ABC6CA48}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D2AB3420-3A70-490D-81F0-8E538A757B67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2AB3420-3A70-490D-81F0-8E538A757B67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2AB3420-3A70-490D-81F0-8E538A757B67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2AB3420-3A70-490D-81F0-8E538A757B67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7EB795CB-EBBE-4DB8-A0B2-7CE0ABC6CA48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7EB795CB-EBBE-4DB8-A0B2-7CE0ABC6CA48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7EB795CB-EBBE-4DB8-A0B2-7CE0ABC6CA48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7EB795CB-EBBE-4DB8-A0B2-7CE0ABC6CA48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A598DAC4-A570-43EE-BCDD-363987D21822}
+	EndGlobalSection
+EndGlobal
